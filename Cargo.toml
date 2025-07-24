@@ -144,6 +144,9 @@ unsigned-varint = { version = "0.8.0" }
 web-time = "1.1.0"
 hashlink = "0.11.0"
 
+ed25519-dalek = { version = "2.1", features = ["alloc", "pkcs8", "pem"] }
+webpki = { version = "0.103", package = "rustls-webpki", features = ["std"] }
+
 [patch.crates-io]
 
 # Patch away `libp2p-identity` in our dependency tree with the workspace version.
